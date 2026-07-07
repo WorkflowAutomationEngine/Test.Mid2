@@ -8,22 +8,22 @@ namespace Test.Mid2.Models
 {
     public class EmployeeSalary
     {
-        public Employee Employee { get; init; } = null!;
+        public Employee Employee { get; set; } = null!;
 
-        public decimal Basic { get; init; }
+        public decimal Basic { get; set; }
 
-        public decimal? DearnessAllowance { get; init; }
+        public decimal? DearnessAllowance { get; set; }
 
-        public decimal? HouseRentAllowance { get; init; }
+        public decimal? HouseRentAllowance { get; set; }
 
-        public decimal? Bonus { get; init; }
+        public decimal? Bonus { get; set; }
 
-        public string Currency { get; init; } = "INR";
+        public string Currency { get; set; } = "INR";
 
-        public SalaryFrequency Frequency { get; init; } = SalaryFrequency.Monthly;
+        public SalaryFrequency Frequency { get; set; } = SalaryFrequency.Monthly;
 
-        public DateOnly EffectiveFrom { get; init; }
+        public DateOnly EffectiveFrom { get; set; }
 
-        public DateOnly? EffectiveTo { get; init; }
+        public DateOnly? EffectiveTo { get; set; }
     }
 }
